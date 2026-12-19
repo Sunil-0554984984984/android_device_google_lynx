@@ -17,3 +17,6 @@ ro.build.device_family=P10C10L10
 
 # Quick start
 ro.quick_start.device_id=lynx
+
+# Lunaris AOSP
+ro.lunaris.maintainer=Sunil
